@@ -2,7 +2,7 @@
 
 - 🔭 I’m currently working on something exciting at SUSTech/PCL.
 - 🌱 I’m currently diving deeper into Visual Place Recognition / Geo-localization / Localization.
-- 📫 How to reach me: liubx@pcl.ac.cn
+- 📫 How to reach me: binuxliu@gmail.com
   
 ————————————————
 
